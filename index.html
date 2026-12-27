@@ -45,12 +45,14 @@ footer{color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);margi
 <div id="content">
 <header><div class="kicker">國中社會 A++</div><h1>國中社會重點整理</h1>
 <p class="lede">歷史、地理、公民，依教育部 108 課綱整理，<strong>康軒、南一、翰林三版通用</strong>。★ 標記是會考常考重點，讀完各科再做總複習，目標 A++。</p></header>
-<nav><a href="index.html" class="on">首頁</a><a href="history.html">歷史</a><a href="geography.html">地理</a><a href="civics.html">公民</a><a href="exam.html">社會總複習</a></nav>
+<nav><a href="index.html" class=on>首頁</a><a href="history.html">歷史</a><a href="geography.html">地理</a><a href="civics.html">公民</a><a href="practice.html">題組練習</a><a href="flashcards.html">自測閃卡</a><a href="exam.html">社會總複習</a></nav>
 
 <div class="entry-grid">
 <a class="entry" href="history.html"><strong>歷史</strong><small>台灣史・中國史・世界史，年代與因果一次看懂</small></a>
 <a class="entry" href="geography.html"><strong>地理</strong><small>台灣・中國・世界，圖表判讀是拿分關鍵</small></a>
 <a class="entry" href="civics.html"><strong>公民</strong><small>政治・法律・經濟，概念與生活應用</small></a>
+<a class="entry" href="practice.html"><strong>題組練習</strong><small>史地公各 10 組原創題組，先做再看解析</small></a>
+<a class="entry" href="flashcards.html"><strong>自測閃卡</strong><small>年代・概念・數字，點卡片翻面對答案</small></a>
 <a class="entry" href="exam.html"><strong>社會總複習</strong><small>跨科整合、常見陷阱、考前衝刺清單</small></a>
 </div>
 
@@ -63,6 +65,25 @@ footer{color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);margi
 </ul>
 <div class="tip">三個版本的課本章節順序不同，但核心內容都照 108 課綱。這份整理照課綱主題編排，不管學校用哪一版都能對照複習。</div>
 </div>
+<div class="card" id="progress-card"><h2>複習進度勾選表</h2>
+<p class="lede">讀完一章就勾起來，進度會存在這台裝置的瀏覽器裡，下次打開還在。</p>
+<div style="background:var(--soft);border-radius:999px;height:16px;overflow:hidden"><div id="progress-bar" style="background:var(--accent);height:100%;width:0%"></div></div>
+<p id="progress-text" class="lede"></p><h3 style="margin:14px 0 6px">歷史</h3><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="歷史-台灣史"> 台灣史</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="歷史-中國史"> 中國史</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="歷史-世界史"> 世界史</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="歷史-年代速記表"> 年代速記表</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="歷史-易混淆比較"> 易混淆比較</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="歷史-歷屆趨勢補強"> 歷屆趨勢補強</label><h3 style="margin:14px 0 6px">地理</h3><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="地理-地理基本概念"> 地理基本概念</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="地理-台灣地理"> 台灣地理</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="地理-中國地理"> 中國地理</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="地理-世界地理"> 世界地理</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="地理-圖表判讀專區"> 圖表判讀專區</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="地理-易混淆比較"> 易混淆比較</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="地理-歷屆趨勢補強"> 歷屆趨勢補強</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="地理-圖解專區"> 圖解專區</label><h3 style="margin:14px 0 6px">公民</h3><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="公民-個人與社會"> 個人與社會</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="公民-政治"> 政治</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="公民-法律"> 法律</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="公民-經濟"> 經濟</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="公民-易混淆比較表"> 易混淆比較表</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="公民-年齡數字總整理"> 年齡數字總整理</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="公民-歷屆趨勢補強"> 歷屆趨勢補強</label><h3 style="margin:14px 0 6px">練習與總複習</h3><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="練習與總複習-歷史題組 10 組"> 歷史題組 10 組</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="練習與總複習-地理題組 10 組"> 地理題組 10 組</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="練習與總複習-公民題組 10 組"> 公民題組 10 組</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="練習與總複習-自測閃卡"> 自測閃卡</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="練習與總複習-社會總複習"> 社會總複習</label><label style="display:block;padding:4px 0"><input type="checkbox" data-progress="練習與總複習-考前衝刺清單"> 考前衝刺清單</label></div>
+<script>
+(function(){
+ var KEY='ss_progress_v1';var saved={};
+ try{saved=JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){}
+ var boxes=document.querySelectorAll('[data-progress]');
+ function update(){var done=0;boxes.forEach(function(b){if(b.checked)done++;});
+  var pct=boxes.length?Math.round(done/boxes.length*100):0;
+  document.getElementById('progress-bar').style.width=pct+'%';
+  document.getElementById('progress-text').textContent='已完成 '+done+' / '+boxes.length+'（'+pct+'%）'+(pct===100?'，全部讀完了，衝刺 A++！':'');}
+ boxes.forEach(function(b){b.checked=!!saved[b.getAttribute('data-progress')];
+  b.addEventListener('change',function(){saved[b.getAttribute('data-progress')]=b.checked;
+   try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){} update();});});
+ update();
+})();
+</script>
 <footer>國中社會重點整理・依 108 課綱，三版通用</footer>
 </div>
 </div>

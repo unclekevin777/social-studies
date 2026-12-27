@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="zh-Hant-TW"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>自測閃卡｜國中社會 A++</title>
+<script>if(sessionStorage.getItem('ss_auth')!=='1'){location.replace('index.html');}</script>
+<style>
+:root{--bg:#faf6ef;--card:#fffdf8;--ink:#2f2a24;--muted:#7a6f60;--line:#e7dcc9;--accent:#8a5a2b;--accent2:#b06a4a;--soft:#f3ecdf;--warn:#fdf3d8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;line-height:1.85;font-size:16.5px}
+.wrap{max-width:860px;margin:auto;padding:20px 16px 64px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 20px}
+nav a{text-decoration:none;color:var(--accent);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:700;font-size:15px}
+nav a.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+h1{font-size:30px;line-height:1.35;margin:10px 0 4px;color:var(--accent)}
+.sub{color:var(--muted);margin:0 0 18px}
+h2{font-size:23px;color:var(--accent);border-bottom:2px solid var(--line);padding-bottom:6px;margin:34px 0 14px}
+h3{font-size:19px;color:var(--accent2);margin:24px 0 8px}
+h4{font-size:17px;margin:18px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:16px 0;box-shadow:0 2px 10px rgba(90,65,35,.06)}
+ul,ol{padding-left:22px;margin:8px 0}
+li{margin:5px 0}
+.tbl{overflow-x:auto;margin:12px 0;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:15.5px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft);color:var(--accent);white-space:nowrap}
+.star{color:#c0392b;font-weight:700;white-space:nowrap}
+.tip{background:var(--warn);border:1px solid #ecd9a0;border-radius:12px;padding:13px 16px;margin:14px 0}
+.tip b{color:#8a6d1a}
+.key{background:var(--soft);border-radius:12px;padding:13px 16px;margin:12px 0}
+small,.muted{color:var(--muted)}
+footer{color:var(--muted);text-align:center;margin-top:44px;font-size:14px;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:640px){body{font-size:16px}.card{padding:16px}h1{font-size:26px}table{min-width:520px}}
+
+.q{margin:14px 0;padding:14px 16px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.q p{margin:6px 0}.opts{margin:6px 0 6px 4px}.opts li{margin:3px 0}
+details{margin-top:10px;background:var(--soft);border-radius:10px;padding:8px 14px}
+summary{cursor:pointer;font-weight:700;color:var(--accent)}
+.src{background:#fff;border-left:4px solid var(--accent2);padding:10px 14px;margin:12px 0;border-radius:0 10px 10px 0}
+svg{max-width:100%;height:auto;display:block;margin:10px auto}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.filters button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 16px;font-size:15px;cursor:pointer;font-family:inherit}
+.filters button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.flash-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(max-width:640px){.flash-grid{grid-template-columns:1fr}}
+.flash{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:18px;cursor:pointer;min-height:118px;text-align:left;font-family:inherit;font-size:16px;color:var(--ink);width:100%}
+.flash .tag{font-size:12.5px;color:#fff;background:var(--accent2);border-radius:999px;padding:2px 10px;display:inline-block;margin-bottom:8px}
+.flash .front{font-weight:700;font-size:17px}
+.flash .back{display:none;color:#4c4438}
+.flash.flip{background:var(--warn)}
+.flash.flip .back{display:block}
+.flash .hint{font-size:13px;color:var(--muted);margin-top:8px}
+</style>
+</head><body><div class="wrap">
+<nav><a href="index.html">首頁</a><a href="history.html">歷史</a><a href="geography.html">地理</a><a href="civics.html">公民</a><a href="practice.html">題組練習</a><a href="flashcards.html" class=on>自測閃卡</a><a href="exam.html">社會總複習</a></nav>
+<h1>自測閃卡</h1>
+<p class="sub">歷史年代・地理概念・公民數字｜先回答，再點卡片翻面對答案。</p>
+<div class="tip"><b>用法：</b>看題目先在心裡回答，再點卡片翻面對答案。共 66 張，可用按鈕只看單科。答錯的卡片記下來，隔天再測一次。</div>
+<div class="filters"><button class="on" data-f="all">全部</button><button data-f="歷史">歷史</button><button data-f="地理">地理</button><button data-f="公民">公民</button></div>
+<div class="flash-grid">
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">長濱文化屬於哪個時代？代表特色？</div><div class="back">舊石器時代晚期；打製石器、採集狩獵，無農業與陶器</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">圓山文化與卑南文化的共同點？</div><div class="back">新石器時代；磨製石器、陶器、農業</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">荷蘭人何時到台灣？建何城？</div><div class="back">1624 年；熱蘭遮城（今安平古堡）</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">鄭成功驅逐荷蘭人的年份？</div><div class="back">1662 年</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">清廷何時將台灣納入版圖？初設何制？</div><div class="back">1683 年攻台，1684 年設台灣府（一府三縣），隸福建省</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">台灣開港的背景條約？</div><div class="back">1858 天津條約、1860 北京條約</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">牡丹社事件年份與影響？</div><div class="back">1874 年；清廷重視台灣防務，沈葆楨來台「開山撫番」</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">台灣建省年份？首任巡撫？</div><div class="back">1885 年；劉銘傳</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">馬關條約年份與內容？</div><div class="back">1895 年；割讓台灣、澎湖給日本</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">霧社事件年份？領導者？</div><div class="back">1930 年；賽德克族莫那魯道</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">皇民化運動開始年份？背景？</div><div class="back">1937 年中日戰爭爆發後</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">二二八事件年份？</div><div class="back">1947 年</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">台灣解嚴年份？</div><div class="back">1987 年</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">首次總統直選年份？</div><div class="back">1996 年</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">首次政黨輪替年份？</div><div class="back">2000 年</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">郡縣制與科舉制、行省制各始於？</div><div class="back">秦、隋（盛於唐）、元</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">交子出現於何時何地？</div><div class="back">北宋四川，世界最早紙幣之一</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">鴉片戰爭與南京條約年份？</div><div class="back">1840～1842 年；1842 南京條約割香港島、開五口</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">辛亥革命年份？中華民國成立？</div><div class="back">1911 年武昌起義；1912 年 1 月 1 日中華民國成立</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">五四運動年份？訴求？</div><div class="back">1919 年；反對巴黎和會將山東權益轉給日本，提倡新文化</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">第一次世界大戰年份？導火線？</div><div class="back">1914～1918 年；奧匈帝國皇儲遇刺</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="歷史"><span class="tag">歷史</span><div class="front">聯合國成立年份？</div><div class="back">1945 年</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">經度每差 15 度，時間差多少？</div><div class="back">1 小時；東邊時間較早</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">台灣最北端與最南端？</div><div class="back">富貴角；鵝鑾鼻</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">台灣最高峰？</div><div class="back">玉山（3,952 公尺）</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">台灣最長河川？</div><div class="back">濁水溪</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">等高線密集代表？</div><div class="back">坡度陡峭</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">等高線 V 字尖端指向？</div><div class="back">高處／上游方向</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">冬季台灣北部多雨的原因？</div><div class="back">東北季風迎風面</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">梅雨季節約在？</div><div class="back">5～6 月</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">台灣南部乾季約在？</div><div class="back">11 月～翌年 4 月</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">熱帶雨林氣候特徵？</div><div class="back">全年高溫多雨，年溫差小</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">地中海型氣候特徵？</div><div class="back">夏乾冬雨</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">溫帶海洋性氣候特徵？</div><div class="back">全年溫和多雨，年溫差小（西歐）</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">沙漠多分布在何緯度？原因？</div><div class="back">南北緯 20～30 度副熱帶高壓帶，氣流下沉乾燥</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">中國地勢特徵？</div><div class="back">西高東低，三級階梯</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">黃河與長江何者水量較豐？</div><div class="back">長江（流域氣候較濕潤）</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">人口金字塔底部寬代表？</div><div class="back">幼年人口多、出生率高</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">都市化率的定義？</div><div class="back">都市人口占總人口比例</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">台灣位於哪兩個板塊交界？</div><div class="back">歐亞板塊與菲律賓海板塊</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">太陽能適合的區位條件？</div><div class="back">日照長、少雲雨（迴歸線附近、乾季長）</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">碳匯的例子？</div><div class="back">森林、海洋、濕地、土壤</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">地名「崙」與「鯤鯓」各指？</div><div class="back">崙＝小山丘／台地；鯤鯓＝沿海沙洲</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="地理"><span class="tag">地理</span><div class="front">比例尺 1:50000，圖上 2 公分實際距離？</div><div class="back">1 公里</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">民法成年年齡？</div><div class="back">18 歲</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">少年事件處理法適用年齡？</div><div class="back">12 歲以上未滿 18 歲</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">刑法完全責任能力年齡？</div><div class="back">18 歲以上（14～18 歲得減輕）</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">總統任期與連任限制？</div><div class="back">4 年，得連任一次</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">立法委員任期？</div><div class="back">4 年</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">罷免通過門檻？</div><div class="back">同意票多於不同意票，且達選舉人總數四分之一以上</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">公投通過門檻（全國性）？</div><div class="back">有效同意票多於不同意票，且同意票達投票權人總數四分之一以上</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">五院為何？</div><div class="back">行政院、立法院、司法院、考試院、監察院</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">監察院職權？</div><div class="back">彈劾、糾舉、糾正、審計</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">對行政處分不服的救濟順序？</div><div class="back">申訴／訴願 → 行政訴訟</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">網購七天鑑賞期的法源？</div><div class="back">消費者保護法通訊交易解除權</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">調解成立的效力？</div><div class="back">與法院確定判決有同一效力</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">機會成本的定義？</div><div class="back">放棄的選項中價值最高者</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">外部成本的例子？</div><div class="back">工廠排放廢水污染河川</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">勞動三權為何？</div><div class="back">團結權、協商權、爭議權</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">基本工資由誰核定？</div><div class="back">勞動部擬定，行政院核定</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">憲法保障的基本權利包括？</div><div class="back">平等權、自由權、受益權、參政權</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">言論自由的界限？</div><div class="back">不得侵害他人權利與公共利益</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">聯合國安理會常任理事國有？</div><div class="back">美、英、法、俄、中五國，具否決權</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">世界人權宣言通過年份？</div><div class="back">1948 年</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">供需均衡的定義？</div><div class="back">需求量等於供給量時的價格</div><div class="hint">點一下看答案</div></button>
+<button class="flash" data-subj="公民"><span class="tag">公民</span><div class="front">通貨膨脹的定義？</div><div class="back">物價水準持續上漲，貨幣購買力下降</div><div class="hint">點一下看答案</div></button>
+</div>
+<script>
+document.querySelectorAll('.flash').forEach(function(c){c.addEventListener('click',function(){c.classList.toggle('flip');c.querySelector('.hint').textContent=c.classList.contains('flip')?'點一下蓋回答案':'點一下看答案';});});
+document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){
+ document.querySelectorAll('.filters button').forEach(function(x){x.classList.remove('on');});b.classList.add('on');
+ var f=b.getAttribute('data-f');
+ document.querySelectorAll('.flash').forEach(function(c){c.style.display=(f==='all'||c.getAttribute('data-subj')===f)?'':'none';});
+});});
+</script>
+<footer>國中社會重點整理・依 108 課綱，三版通用</footer>
+</div>
+</body></html>
